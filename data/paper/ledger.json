@@ -25,20 +25,20 @@
    "t1_done": false
   },
   {
-   "id": 13,
-   "book": "intraday",
-   "ticker": "THYAO",
-   "strategy": "VWAP geri alımı",
-   "entry_time": "2026-11-30T14:18:49+03:00",
-   "entry": 317.0667,
-   "shares": 7,
-   "remaining": 7,
-   "stop": 316.18,
-   "stop_initial": 316.18,
-   "t1": 317.31,
-   "t2": 317.76,
-   "risk_amount": 9.54,
-   "entry_commission": 3.33,
+   "id": 14,
+   "book": "swing",
+   "ticker": "GARAN",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-11-30T18:44:08.471602+03:00",
+   "entry": 140.3402,
+   "shares": 12,
+   "remaining": 12,
+   "stop": 133.05,
+   "stop_initial": 133.05,
+   "t1": 159.57,
+   "t2": 172.83,
+   "risk_amount": 90.01,
+   "entry_commission": 2.53,
    "exits": [],
    "t1_done": false
   }
@@ -387,6 +387,36 @@
    "r_multiple": -1.18,
    "exit_time": "2026-11-30T10:55:00+03:00",
    "exit_reason": "stop"
+  },
+  {
+   "id": 13,
+   "book": "intraday",
+   "ticker": "THYAO",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-11-30T14:18:49+03:00",
+   "entry": 317.0667,
+   "shares": 7,
+   "remaining": 0,
+   "stop": 316.18,
+   "stop_initial": 316.18,
+   "t1": 317.31,
+   "t2": 317.76,
+   "risk_amount": 9.54,
+   "entry_commission": 3.33,
+   "exits": [
+    {
+     "time": "2026-11-30T14:20:00+03:00",
+     "shares": 7,
+     "price": 315.8638,
+     "reason": "stop",
+     "pnl": -15.07
+    }
+   ],
+   "t1_done": false,
+   "pnl": -15.07,
+   "r_multiple": -1.58,
+   "exit_time": "2026-11-30T14:20:00+03:00",
+   "exit_reason": "stop"
   }
  ],
  "equity": {
@@ -450,6 +480,10 @@
    {
     "date": "2026-11-27",
     "equity": 9889.94
+   },
+   {
+    "date": "2026-11-30",
+    "equity": 9838.64
    }
   ],
   "swing": [
@@ -512,8 +546,12 @@
    {
     "date": "2026-11-27",
     "equity": 19606.07
+   },
+   {
+    "date": "2026-11-30",
+    "equity": 19596.89
    }
   ]
  },
- "next_id": 14
+ "next_id": 15
 }
