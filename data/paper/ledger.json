@@ -23,6 +23,24 @@
    "entry_commission": 2.59,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 12,
+   "book": "intraday",
+   "ticker": "BIMAS",
+   "strategy": "Açılış aralığı kırılımı",
+   "entry_time": "2026-11-30T10:47:19+03:00",
+   "entry": 380.1297,
+   "shares": 6,
+   "remaining": 6,
+   "stop": 375.6,
+   "stop_initial": 375.6,
+   "t1": 382.69,
+   "t2": 385.53,
+   "risk_amount": 30.6,
+   "entry_commission": 3.42,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -467,5 +485,5 @@
    }
   ]
  },
- "next_id": 12
+ "next_id": 13
 }
