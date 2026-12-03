@@ -540,6 +540,14 @@
     "trigger": "schedule",
     "quality": "gecikmeli",
     "headline": "Gün ortası: BIST 100 10.969,31 (−%1,24), yön: aşağı."
+   },
+   "close": {
+    "status": "ok",
+    "generated_at": "2026-12-03T19:47:13+03:00",
+    "delay_minutes": 92,
+    "trigger": "schedule",
+    "quality": "guvenilir",
+    "headline": "Kapanış: BIST 100 10.888,20 (−%1,98), 9 yükselen / 62 düşen."
    }
   }
  },
@@ -1068,16 +1076,25 @@
    "slot": "midday",
    "status": "ok",
    "message": "Gün Ortası Raporu üretildi (+105 dk, kalite: Gecikmeli)"
+  },
+  {
+   "ts": "2026-12-03T19:47:13+03:00",
+   "event": "report",
+   "slot": "close",
+   "status": "ok",
+   "message": "Kapanış Raporu üretildi (+92 dk, kalite: Güvenilir)"
   }
  ],
  "days": {},
  "last_run": {
-  "at": "2026-12-03T16:28:35+03:00",
+  "at": "2026-12-03T19:47:50+03:00",
   "trigger": "schedule",
-  "slots": [],
+  "slots": [
+   "close"
+  ],
   "failed": [],
-  "requests": 0,
-  "fetch_failures": 0
+  "requests": 203,
+  "fetch_failures": 8
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }
