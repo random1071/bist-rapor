@@ -41,6 +41,24 @@
    "entry_commission": 2.53,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 15,
+   "book": "intraday",
+   "ticker": "GARAN",
+   "strategy": "Açılış aralığı kırılımı",
+   "entry_time": "2026-12-04T14:10:47+03:00",
+   "entry": 141.141,
+   "shares": 17,
+   "remaining": 17,
+   "stop": 139.82,
+   "stop_initial": 139.82,
+   "t1": 142.36,
+   "t2": 143.37,
+   "risk_amount": 26.06,
+   "entry_commission": 3.6,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -577,5 +595,5 @@
    }
   ]
  },
- "next_id": 15
+ "next_id": 16
 }
