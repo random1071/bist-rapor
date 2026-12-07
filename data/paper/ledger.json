@@ -59,6 +59,24 @@
    "entry_commission": 1.94,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 17,
+   "book": "intraday",
+   "ticker": "EUPWR",
+   "strategy": "Açılış aralığı kırılımı",
+   "entry_time": "2026-12-07T14:16:31+03:00",
+   "entry": 33.4134,
+   "shares": 53,
+   "remaining": 53,
+   "stop": 32.66,
+   "stop_initial": 32.66,
+   "t1": 34.31,
+   "t2": 34.98,
+   "risk_amount": 42.59,
+   "entry_commission": 2.66,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -633,5 +651,5 @@
    }
   ]
  },
- "next_id": 17
+ "next_id": 18
 }
