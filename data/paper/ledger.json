@@ -61,20 +61,20 @@
    "t1_done": false
   },
   {
-   "id": 17,
-   "book": "intraday",
-   "ticker": "EUPWR",
-   "strategy": "Açılış aralığı kırılımı",
-   "entry_time": "2026-12-07T14:16:31+03:00",
-   "entry": 33.4134,
-   "shares": 53,
-   "remaining": 53,
-   "stop": 32.66,
-   "stop_initial": 32.66,
-   "t1": 34.31,
-   "t2": 34.98,
-   "risk_amount": 42.59,
-   "entry_commission": 2.66,
+   "id": 18,
+   "book": "swing",
+   "ticker": "THYAO",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-12-07T18:46:35.586249+03:00",
+   "entry": 310.8105,
+   "shares": 7,
+   "remaining": 7,
+   "stop": 299.95,
+   "stop_initial": 299.95,
+   "t1": 336.39,
+   "t2": 354.61,
+   "risk_amount": 79.29,
+   "entry_commission": 3.26,
    "exits": [],
    "t1_done": false
   }
@@ -483,6 +483,36 @@
    "r_multiple": -1.23,
    "exit_time": "2026-12-04T16:25:00+03:00",
    "exit_reason": "stop"
+  },
+  {
+   "id": 17,
+   "book": "intraday",
+   "ticker": "EUPWR",
+   "strategy": "Açılış aralığı kırılımı",
+   "entry_time": "2026-12-07T14:16:31+03:00",
+   "entry": 33.4134,
+   "shares": 53,
+   "remaining": 0,
+   "stop": 32.66,
+   "stop_initial": 32.66,
+   "t1": 34.31,
+   "t2": 34.98,
+   "risk_amount": 42.59,
+   "entry_commission": 2.66,
+   "exits": [
+    {
+     "time": "2026-12-07T15:05:00+03:00",
+     "shares": 53,
+     "price": 32.6273,
+     "reason": "stop",
+     "pnl": -46.92
+    }
+   ],
+   "t1_done": false,
+   "pnl": -46.92,
+   "r_multiple": -1.1,
+   "exit_time": "2026-12-07T15:05:00+03:00",
+   "exit_reason": "stop"
   }
  ],
  "equity": {
@@ -566,6 +596,10 @@
    {
     "date": "2026-12-04",
     "equity": 9806.64
+   },
+   {
+    "date": "2026-12-07",
+    "equity": 9759.72
    }
   ],
   "swing": [
@@ -648,8 +682,12 @@
    {
     "date": "2026-12-04",
     "equity": 19599.2
+   },
+   {
+    "date": "2026-12-07",
+    "equity": 19496.23
    }
   ]
  },
- "next_id": 18
+ "next_id": 19
 }
