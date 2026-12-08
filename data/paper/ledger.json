@@ -77,24 +77,6 @@
    "entry_commission": 3.26,
    "exits": [],
    "t1_done": false
-  },
-  {
-   "id": 19,
-   "book": "intraday",
-   "ticker": "TOASO",
-   "strategy": "VWAP geri alımı",
-   "entry_time": "2026-12-08T10:32:01+03:00",
-   "entry": 250.0498,
-   "shares": 9,
-   "remaining": 9,
-   "stop": 247.61,
-   "stop_initial": 247.61,
-   "t1": 251.88,
-   "t2": 253.59,
-   "risk_amount": 25.33,
-   "entry_commission": 3.38,
-   "exits": [],
-   "t1_done": false
   }
  ],
  "closed": [
@@ -530,6 +512,36 @@
    "pnl": -46.92,
    "r_multiple": -1.1,
    "exit_time": "2026-12-07T15:05:00+03:00",
+   "exit_reason": "stop"
+  },
+  {
+   "id": 19,
+   "book": "intraday",
+   "ticker": "TOASO",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-12-08T10:32:01+03:00",
+   "entry": 250.0498,
+   "shares": 9,
+   "remaining": 0,
+   "stop": 247.61,
+   "stop_initial": 247.61,
+   "t1": 251.88,
+   "t2": 253.59,
+   "risk_amount": 25.33,
+   "entry_commission": 3.38,
+   "exits": [
+    {
+     "time": "2026-12-08T11:15:00+03:00",
+     "shares": 9,
+     "price": 247.3624,
+     "reason": "stop",
+     "pnl": -30.91
+    }
+   ],
+   "t1_done": false,
+   "pnl": -30.91,
+   "r_multiple": -1.22,
+   "exit_time": "2026-12-08T11:15:00+03:00",
    "exit_reason": "stop"
   }
  ],
