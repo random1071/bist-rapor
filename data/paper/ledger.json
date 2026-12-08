@@ -77,6 +77,24 @@
    "entry_commission": 3.26,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 20,
+   "book": "swing",
+   "ticker": "CCOLA",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-12-08T18:41:41.467231+03:00",
+   "entry": 79.7296,
+   "shares": 13,
+   "remaining": 13,
+   "stop": 72.74,
+   "stop_initial": 72.74,
+   "t1": 91.1,
+   "t2": 100.29,
+   "risk_amount": 92.42,
+   "entry_commission": 1.55,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -630,6 +648,10 @@
    {
     "date": "2026-12-07",
     "equity": 9759.72
+   },
+   {
+    "date": "2026-12-08",
+    "equity": 9728.81
    }
   ],
   "swing": [
@@ -716,8 +738,12 @@
    {
     "date": "2026-12-07",
     "equity": 19496.23
+   },
+   {
+    "date": "2026-12-08",
+    "equity": 19501.04
    }
   ]
  },
- "next_id": 20
+ "next_id": 21
 }
