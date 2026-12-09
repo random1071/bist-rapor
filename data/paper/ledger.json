@@ -95,6 +95,24 @@
    "entry_commission": 1.55,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 21,
+   "book": "intraday",
+   "ticker": "KRDMD",
+   "strategy": "Açılış aralığı kırılımı",
+   "entry_time": "2026-12-09T11:05:35+03:00",
+   "entry": 34.5145,
+   "shares": 70,
+   "remaining": 70,
+   "stop": 34.16,
+   "stop_initial": 34.16,
+   "t1": 34.95,
+   "t2": 35.27,
+   "risk_amount": 28.44,
+   "entry_commission": 3.62,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -745,5 +763,5 @@
    }
   ]
  },
- "next_id": 21
+ "next_id": 22
 }
