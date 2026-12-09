@@ -1304,14 +1304,12 @@
  ],
  "days": {},
  "last_run": {
-  "at": "2026-12-09T15:02:51+03:00",
+  "at": "2026-12-09T15:49:28+03:00",
   "trigger": "schedule",
-  "slots": [
-   "midday"
-  ],
+  "slots": [],
   "failed": [],
-  "requests": 203,
-  "fetch_failures": 8
+  "requests": 0,
+  "fetch_failures": 0
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }
