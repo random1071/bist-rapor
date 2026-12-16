@@ -68,15 +68,23 @@
    "entry_time": "2026-12-07T18:46:35.586249+03:00",
    "entry": 310.8105,
    "shares": 7,
-   "remaining": 7,
-   "stop": 299.95,
+   "remaining": 4,
+   "stop": 310.8105,
    "stop_initial": 299.95,
    "t1": 336.39,
    "t2": 354.61,
    "risk_amount": 79.29,
    "entry_commission": 3.26,
-   "exits": [],
-   "t1_done": false
+   "exits": [
+    {
+     "time": "2026-12-14T09:30:00+03:00",
+     "shares": 3,
+     "price": 336.0536,
+     "reason": "hedef 1",
+     "pnl": 72.82
+    }
+   ],
+   "t1_done": true
   },
   {
    "id": 20,
@@ -697,6 +705,10 @@
    {
     "date": "2026-12-10",
     "equity": 9734.36
+   },
+   {
+    "date": "2026-12-16",
+    "equity": 9734.36
    }
   ],
   "swing": [
@@ -795,6 +807,10 @@
    {
     "date": "2026-12-10",
     "equity": 19572.94
+   },
+   {
+    "date": "2026-12-16",
+    "equity": 19690.09
    }
   ]
  },
