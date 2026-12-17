@@ -103,6 +103,24 @@
    "entry_commission": 1.55,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 22,
+   "book": "intraday",
+   "ticker": "DOHOL",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-12-17T16:12:56+03:00",
+   "entry": 17.998,
+   "shares": 134,
+   "remaining": 134,
+   "stop": 17.73,
+   "stop_initial": 17.73,
+   "t1": 18.34,
+   "t2": 18.58,
+   "risk_amount": 39.53,
+   "entry_commission": 3.62,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -814,5 +832,5 @@
    }
   ]
  },
- "next_id": 22
+ "next_id": 23
 }
