@@ -764,6 +764,14 @@
    "opening": {
     "status": "missed",
     "note": "10:15 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   },
+   "close": {
+    "status": "ok",
+    "generated_at": "2026-12-17T19:46:53+03:00",
+    "delay_minutes": 92,
+    "trigger": "schedule",
+    "quality": "guvenilir",
+    "headline": "Kapanış: BIST 100 10.891,46 (+%1,72), 54 yükselen / 14 düşen."
    }
   }
  },
@@ -1516,6 +1524,13 @@
    "slot": "opening",
    "status": "warning",
    "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2026-12-17T19:46:53+03:00",
+   "event": "report",
+   "slot": "close",
+   "status": "ok",
+   "message": "Kapanış Raporu üretildi (+92 dk, kalite: Güvenilir)"
   }
  ],
  "days": {
@@ -1525,12 +1540,14 @@
   }
  },
  "last_run": {
-  "at": "2026-12-17T17:32:40+03:00",
+  "at": "2026-12-17T19:47:41+03:00",
   "trigger": "schedule",
-  "slots": [],
+  "slots": [
+   "close"
+  ],
   "failed": [],
-  "requests": 0,
-  "fetch_failures": 0
+  "requests": 273,
+  "fetch_failures": 12
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }

@@ -61,32 +61,6 @@
    "t1_done": false
   },
   {
-   "id": 18,
-   "book": "swing",
-   "ticker": "THYAO",
-   "strategy": "Yükselen trendde geri çekilme",
-   "entry_time": "2026-12-07T18:46:35.586249+03:00",
-   "entry": 310.8105,
-   "shares": 7,
-   "remaining": 4,
-   "stop": 310.8105,
-   "stop_initial": 299.95,
-   "t1": 336.39,
-   "t2": 354.61,
-   "risk_amount": 79.29,
-   "entry_commission": 3.26,
-   "exits": [
-    {
-     "time": "2026-12-14T09:30:00+03:00",
-     "shares": 3,
-     "price": 336.0536,
-     "reason": "hedef 1",
-     "pnl": 72.82
-    }
-   ],
-   "t1_done": true
-  },
-  {
    "id": 20,
    "book": "swing",
    "ticker": "CCOLA",
@@ -101,24 +75,6 @@
    "t2": 100.29,
    "risk_amount": 92.42,
    "entry_commission": 1.55,
-   "exits": [],
-   "t1_done": false
-  },
-  {
-   "id": 22,
-   "book": "intraday",
-   "ticker": "DOHOL",
-   "strategy": "VWAP geri alımı",
-   "entry_time": "2026-12-17T16:12:56+03:00",
-   "entry": 17.998,
-   "shares": 134,
-   "remaining": 134,
-   "stop": 17.73,
-   "stop_initial": 17.73,
-   "t1": 18.34,
-   "t2": 18.58,
-   "risk_amount": 39.53,
-   "entry_commission": 3.62,
    "exits": [],
    "t1_done": false
   }
@@ -624,6 +580,73 @@
    "r_multiple": 0.2,
    "exit_time": "2026-12-09T11:10:00+03:00",
    "exit_reason": "maliyette stop"
+  },
+  {
+   "id": 22,
+   "book": "intraday",
+   "ticker": "DOHOL",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-12-17T16:12:56+03:00",
+   "entry": 17.998,
+   "shares": 134,
+   "remaining": 0,
+   "stop": 17.73,
+   "stop_initial": 17.73,
+   "t1": 18.34,
+   "t2": 18.58,
+   "risk_amount": 39.53,
+   "entry_commission": 3.62,
+   "exits": [
+    {
+     "time": "2026-12-17T19:46:53.251312+03:00",
+     "shares": 134,
+     "price": 17.8521,
+     "reason": "seans sonu",
+     "pnl": -26.75
+    }
+   ],
+   "t1_done": false,
+   "pnl": -26.75,
+   "r_multiple": -0.68,
+   "exit_time": "2026-12-17T19:46:53.251312+03:00",
+   "exit_reason": "seans sonu"
+  },
+  {
+   "id": 18,
+   "book": "swing",
+   "ticker": "THYAO",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-12-07T18:46:35.586249+03:00",
+   "entry": 310.8105,
+   "shares": 7,
+   "remaining": 0,
+   "stop": 310.8105,
+   "stop_initial": 299.95,
+   "t1": 336.39,
+   "t2": 354.61,
+   "risk_amount": 79.29,
+   "entry_commission": 3.26,
+   "exits": [
+    {
+     "time": "2026-12-14T09:30:00+03:00",
+     "shares": 3,
+     "price": 336.0536,
+     "reason": "hedef 1",
+     "pnl": 72.82
+    },
+    {
+     "time": "2026-12-08T09:30:00+03:00",
+     "shares": 4,
+     "price": 310.4997,
+     "reason": "maliyette stop",
+     "pnl": -4.97
+    }
+   ],
+   "t1_done": true,
+   "pnl": 67.85,
+   "r_multiple": 0.86,
+   "exit_time": "2026-12-08T09:30:00+03:00",
+   "exit_reason": "maliyette stop"
   }
  ],
  "equity": {
@@ -727,6 +750,10 @@
    {
     "date": "2026-12-16",
     "equity": 9734.36
+   },
+   {
+    "date": "2026-12-17",
+    "equity": 9707.61
    }
   ],
   "swing": [
@@ -829,6 +856,10 @@
    {
     "date": "2026-12-16",
     "equity": 19690.09
+   },
+   {
+    "date": "2026-12-17",
+    "equity": 19684.56
    }
   ]
  },
