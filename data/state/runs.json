@@ -799,6 +799,28 @@
     "quality": "guvenilir",
     "headline": "Kapanış: BIST 100 11.009,96 (+%1,09), 44 yükselen / 24 düşen."
    }
+  },
+  "2026-12-21": {
+   "close": {
+    "status": "ok",
+    "generated_at": "2026-12-21T18:47:19+03:00",
+    "delay_minutes": 32,
+    "trigger": "schedule",
+    "quality": "guvenilir",
+    "headline": "Kapanış: BIST 100 11.098,00 (+%0,80), 43 yükselen / 27 düşen."
+   },
+   "premarket": {
+    "status": "missed",
+    "note": "09:45 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   },
+   "opening": {
+    "status": "missed",
+    "note": "10:15 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   },
+   "midday": {
+    "status": "missed",
+    "note": "14:00 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   }
   }
  },
  "log": [
@@ -1592,6 +1614,34 @@
    "slot": null,
    "status": "info",
    "message": "Bugün işlem yok: Hafta sonu"
+  },
+  {
+   "ts": "2026-12-21T18:47:19+03:00",
+   "event": "report",
+   "slot": "close",
+   "status": "ok",
+   "message": "Kapanış Raporu üretildi (+32 dk, kalite: Güvenilir)"
+  },
+  {
+   "ts": "2026-12-21T18:47:55+03:00",
+   "event": "missed",
+   "slot": "premarket",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2026-12-21T18:47:55+03:00",
+   "event": "missed",
+   "slot": "opening",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2026-12-21T18:47:55+03:00",
+   "event": "missed",
+   "slot": "midday",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
   }
  ],
  "days": {
@@ -1605,12 +1655,14 @@
   }
  },
  "last_run": {
-  "at": "2026-12-19T00:14:24+03:00",
+  "at": "2026-12-21T18:47:55+03:00",
   "trigger": "schedule",
-  "slots": [],
+  "slots": [
+   "close"
+  ],
   "failed": [],
-  "requests": 0,
-  "fetch_failures": 0
+  "requests": 203,
+  "fetch_failures": 8
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }
