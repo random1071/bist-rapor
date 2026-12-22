@@ -7,24 +7,6 @@
  },
  "open": [
   {
-   "id": 10,
-   "book": "swing",
-   "ticker": "TAVHL",
-   "strategy": "Yükselen trendde geri çekilme",
-   "entry_time": "2026-11-24T18:43:32.429827+03:00",
-   "entry": 288.288,
-   "shares": 6,
-   "remaining": 6,
-   "stop": 274.29,
-   "stop_initial": 274.29,
-   "t1": 315.28,
-   "t2": 335.77,
-   "risk_amount": 86.58,
-   "entry_commission": 2.59,
-   "exits": [],
-   "t1_done": false
-  },
-  {
    "id": 14,
    "book": "swing",
    "ticker": "GARAN",
@@ -75,6 +57,24 @@
    "t2": 100.29,
    "risk_amount": 92.42,
    "entry_commission": 1.55,
+   "exits": [],
+   "t1_done": false
+  },
+  {
+   "id": 23,
+   "book": "swing",
+   "ticker": "THYAO",
+   "strategy": "Kırılım sonrası yeniden test",
+   "entry_time": "2026-12-22T18:15:05.371915+03:00",
+   "entry": 333.5832,
+   "shares": 7,
+   "remaining": 7,
+   "stop": 321.38,
+   "stop_initial": 321.38,
+   "t1": 355.5,
+   "t2": 375.92,
+   "risk_amount": 88.93,
+   "entry_commission": 3.5,
    "exits": [],
    "t1_done": false
   }
@@ -647,6 +647,36 @@
    "r_multiple": 0.86,
    "exit_time": "2026-12-08T09:30:00+03:00",
    "exit_reason": "maliyette stop"
+  },
+  {
+   "id": 10,
+   "book": "swing",
+   "ticker": "TAVHL",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-11-24T18:43:32.429827+03:00",
+   "entry": 288.288,
+   "shares": 6,
+   "remaining": 0,
+   "stop": 274.29,
+   "stop_initial": 274.29,
+   "t1": 315.28,
+   "t2": 335.77,
+   "risk_amount": 86.58,
+   "entry_commission": 2.59,
+   "exits": [
+    {
+     "time": "2026-12-22T18:15:05.371915+03:00",
+     "shares": 6,
+     "price": 279.2205,
+     "reason": "süre doldu",
+     "pnl": -59.51
+    }
+   ],
+   "t1_done": false,
+   "pnl": -59.51,
+   "r_multiple": -0.69,
+   "exit_time": "2026-12-22T18:15:05.371915+03:00",
+   "exit_reason": "süre doldu"
   }
  ],
  "equity": {
@@ -762,6 +792,10 @@
    {
     "date": "2026-12-21",
     "equity": 9707.61
+   },
+   {
+    "date": "2026-12-22",
+    "equity": 9707.61
    }
   ],
   "swing": [
@@ -876,8 +910,12 @@
    {
     "date": "2026-12-21",
     "equity": 19701.66
+   },
+   {
+    "date": "2026-12-22",
+    "equity": 19597.6
    }
   ]
  },
- "next_id": 23
+ "next_id": 24
 }
