@@ -77,24 +77,6 @@
    "entry_commission": 3.5,
    "exits": [],
    "t1_done": false
-  },
-  {
-   "id": 24,
-   "book": "intraday",
-   "ticker": "MPARK",
-   "strategy": "VWAP geri alımı",
-   "entry_time": "2026-12-25T16:47:25+03:00",
-   "entry": 453.7032,
-   "shares": 5,
-   "remaining": 5,
-   "stop": 451.88,
-   "stop_initial": 451.88,
-   "t1": 454.52,
-   "t2": 455.57,
-   "risk_amount": 12.52,
-   "entry_commission": 3.4,
-   "exits": [],
-   "t1_done": false
   }
  ],
  "closed": [
@@ -695,6 +677,36 @@
    "r_multiple": -0.69,
    "exit_time": "2026-12-22T18:15:05.371915+03:00",
    "exit_reason": "süre doldu"
+  },
+  {
+   "id": 24,
+   "book": "intraday",
+   "ticker": "MPARK",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-12-25T16:47:25+03:00",
+   "entry": 453.7032,
+   "shares": 5,
+   "remaining": 0,
+   "stop": 451.88,
+   "stop_initial": 451.88,
+   "t1": 454.52,
+   "t2": 455.57,
+   "risk_amount": 12.52,
+   "entry_commission": 3.4,
+   "exits": [
+    {
+     "time": "2026-12-25T17:10:00+03:00",
+     "shares": 5,
+     "price": 451.4281,
+     "reason": "stop",
+     "pnl": -18.16
+    }
+   ],
+   "t1_done": false,
+   "pnl": -18.16,
+   "r_multiple": -1.45,
+   "exit_time": "2026-12-25T17:10:00+03:00",
+   "exit_reason": "stop"
   }
  ],
  "equity": {
@@ -822,6 +834,10 @@
    {
     "date": "2026-12-24",
     "equity": 9707.61
+   },
+   {
+    "date": "2026-12-25",
+    "equity": 9689.45
    }
   ],
   "swing": [
@@ -948,6 +964,10 @@
    {
     "date": "2026-12-24",
     "equity": 19648.3
+   },
+   {
+    "date": "2026-12-25",
+    "equity": 19650.75
    }
   ]
  },
