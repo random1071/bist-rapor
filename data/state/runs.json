@@ -1856,14 +1856,12 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T17:02:32+03:00",
+  "at": "2026-12-25T17:19:11+03:00",
   "trigger": "schedule",
-  "slots": [
-   "midday"
-  ],
+  "slots": [],
   "failed": [],
-  "requests": 203,
-  "fetch_failures": 8
+  "requests": 0,
+  "fetch_failures": 0
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }
