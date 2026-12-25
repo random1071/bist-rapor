@@ -77,6 +77,24 @@
    "entry_commission": 3.5,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 24,
+   "book": "intraday",
+   "ticker": "MPARK",
+   "strategy": "VWAP geri alımı",
+   "entry_time": "2026-12-25T16:47:25+03:00",
+   "entry": 453.7032,
+   "shares": 5,
+   "remaining": 5,
+   "stop": 451.88,
+   "stop_initial": 451.88,
+   "t1": 454.52,
+   "t2": 455.57,
+   "risk_amount": 12.52,
+   "entry_commission": 3.4,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -933,5 +951,5 @@
    }
   ]
  },
- "next_id": 24
+ "next_id": 25
 }
