@@ -1858,6 +1858,13 @@
    "slot": "close",
    "status": "ok",
    "message": "Kapanış Raporu üretildi (+0 dk, kalite: Güvenilir)"
+  },
+  {
+   "ts": "2026-12-26T01:00:06+03:00",
+   "event": "holiday",
+   "slot": null,
+   "status": "info",
+   "message": "Bugün işlem yok: Hafta sonu"
   }
  ],
  "days": {
@@ -1868,10 +1875,14 @@
   "2026-12-19": {
    "status": "closed",
    "note": "Hafta sonu"
+  },
+  "2026-12-26": {
+   "status": "closed",
+   "note": "Hafta sonu"
   }
  },
  "last_run": {
-  "at": "2026-12-25T23:50:22+03:00",
+  "at": "2026-12-26T01:00:06+03:00",
   "trigger": "schedule",
   "slots": [],
   "failed": [],
