@@ -7,24 +7,6 @@
  },
  "open": [
   {
-   "id": 14,
-   "book": "swing",
-   "ticker": "GARAN",
-   "strategy": "Yükselen trendde geri çekilme",
-   "entry_time": "2026-11-30T18:44:08.471602+03:00",
-   "entry": 140.3402,
-   "shares": 12,
-   "remaining": 12,
-   "stop": 133.05,
-   "stop_initial": 133.05,
-   "t1": 159.57,
-   "t2": 172.83,
-   "risk_amount": 90.01,
-   "entry_commission": 2.53,
-   "exits": [],
-   "t1_done": false
-  },
-  {
    "id": 16,
    "book": "swing",
    "ticker": "MPARK",
@@ -707,6 +689,36 @@
    "r_multiple": -1.45,
    "exit_time": "2026-12-25T17:10:00+03:00",
    "exit_reason": "stop"
+  },
+  {
+   "id": 14,
+   "book": "swing",
+   "ticker": "GARAN",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-11-30T18:44:08.471602+03:00",
+   "entry": 140.3402,
+   "shares": 12,
+   "remaining": 0,
+   "stop": 133.05,
+   "stop_initial": 133.05,
+   "t1": 159.57,
+   "t2": 172.83,
+   "risk_amount": 90.01,
+   "entry_commission": 2.53,
+   "exits": [
+    {
+     "time": "2026-12-28T19:57:20.344809+03:00",
+     "shares": 12,
+     "price": 138.1617,
+     "reason": "süre doldu",
+     "pnl": -31.16
+    }
+   ],
+   "t1_done": false,
+   "pnl": -31.16,
+   "r_multiple": -0.35,
+   "exit_time": "2026-12-28T19:57:20.344809+03:00",
+   "exit_reason": "süre doldu"
   }
  ],
  "equity": {
@@ -838,6 +850,10 @@
    {
     "date": "2026-12-25",
     "equity": 9689.45
+   },
+   {
+    "date": "2026-12-28",
+    "equity": 9689.45
    }
   ],
   "swing": [
@@ -968,6 +984,10 @@
    {
     "date": "2026-12-25",
     "equity": 19650.75
+   },
+   {
+    "date": "2026-12-28",
+    "equity": 19606.92
    }
   ]
  },
