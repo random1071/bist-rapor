@@ -59,6 +59,24 @@
    "entry_commission": 3.5,
    "exits": [],
    "t1_done": false
+  },
+  {
+   "id": 25,
+   "book": "swing",
+   "ticker": "ALARK",
+   "strategy": "Yükselen trendde geri çekilme",
+   "entry_time": "2026-12-30T18:15:04.848275+03:00",
+   "entry": 105.7056,
+   "shares": 16,
+   "remaining": 16,
+   "stop": 100.39,
+   "stop_initial": 100.39,
+   "t1": 113.82,
+   "t2": 120.54,
+   "risk_amount": 87.59,
+   "entry_commission": 2.54,
+   "exits": [],
+   "t1_done": false
   }
  ],
  "closed": [
@@ -858,6 +876,10 @@
    {
     "date": "2026-12-29",
     "equity": 9689.45
+   },
+   {
+    "date": "2026-12-30",
+    "equity": 9689.45
    }
   ],
   "swing": [
@@ -996,8 +1018,12 @@
    {
     "date": "2026-12-29",
     "equity": 19677.57
+   },
+   {
+    "date": "2026-12-30",
+    "equity": 19718.53
    }
   ]
  },
- "next_id": 25
+ "next_id": 26
 }
