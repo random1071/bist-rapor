@@ -991,6 +991,28 @@
     "quality": "guvenilir",
     "headline": "Kapanış: BIST 100 11.514,09 (+%0,33), 54 yükselen / 17 düşen."
    }
+  },
+  "2026-12-31": {
+   "close": {
+    "status": "ok",
+    "generated_at": "2026-12-31T18:15:04+03:00",
+    "delay_minutes": 0,
+    "trigger": "schedule",
+    "quality": "guvenilir",
+    "headline": "Kapanış: BIST 100 11.761,24 (+%2,12), 64 yükselen / 8 düşen."
+   },
+   "premarket": {
+    "status": "missed",
+    "note": "09:45 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   },
+   "opening": {
+    "status": "missed",
+    "note": "10:15 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   },
+   "midday": {
+    "status": "missed",
+    "note": "14:00 raporu zamanında üretilemedi (bulut zamanlayıcısı gecikmiş/atlamış olabilir). Elle üretilebilir."
+   }
   }
  },
  "log": [
@@ -2015,6 +2037,34 @@
    "slot": "close",
    "status": "ok",
    "message": "Kapanış Raporu üretildi (+0 dk, kalite: Güvenilir)"
+  },
+  {
+   "ts": "2026-12-31T18:15:04+03:00",
+   "event": "report",
+   "slot": "close",
+   "status": "ok",
+   "message": "Kapanış Raporu üretildi (+0 dk, kalite: Güvenilir)"
+  },
+  {
+   "ts": "2026-12-31T18:15:50+03:00",
+   "event": "missed",
+   "slot": "premarket",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2026-12-31T18:15:50+03:00",
+   "event": "missed",
+   "slot": "opening",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2026-12-31T18:15:50+03:00",
+   "event": "missed",
+   "slot": "midday",
+   "status": "warning",
+   "message": "Rapor süresi içinde üretilemedi"
   }
  ],
  "days": {
@@ -2032,12 +2082,14 @@
   }
  },
  "last_run": {
-  "at": "2026-12-31T01:50:32+03:00",
+  "at": "2026-12-31T18:15:50+03:00",
   "trigger": "schedule",
-  "slots": [],
+  "slots": [
+   "close"
+  ],
   "failed": [],
-  "requests": 0,
-  "fetch_failures": 0
+  "requests": 283,
+  "fetch_failures": 8
  },
  "installed_at": "2026-11-09T21:33:33+03:00"
 }
