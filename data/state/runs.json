@@ -2065,6 +2065,13 @@
    "slot": "midday",
    "status": "warning",
    "message": "Rapor süresi içinde üretilemedi"
+  },
+  {
+   "ts": "2027-01-01T00:03:59+03:00",
+   "event": "holiday",
+   "slot": null,
+   "status": "info",
+   "message": "Bugün işlem yok: Yılbaşı"
   }
  ],
  "days": {
@@ -2079,10 +2086,14 @@
   "2026-12-26": {
    "status": "closed",
    "note": "Hafta sonu"
+  },
+  "2027-01-01": {
+   "status": "closed",
+   "note": "Yılbaşı"
   }
  },
  "last_run": {
-  "at": "2026-12-31T21:47:16+03:00",
+  "at": "2027-01-01T00:03:59+03:00",
   "trigger": "schedule",
   "slots": [],
   "failed": [],
