@@ -2072,6 +2072,13 @@
    "slot": null,
    "status": "info",
    "message": "Bugün işlem yok: Yılbaşı"
+  },
+  {
+   "ts": "2027-01-02T00:28:15+03:00",
+   "event": "holiday",
+   "slot": null,
+   "status": "info",
+   "message": "Bugün işlem yok: Hafta sonu"
   }
  ],
  "days": {
@@ -2090,10 +2097,14 @@
   "2027-01-01": {
    "status": "closed",
    "note": "Yılbaşı"
+  },
+  "2027-01-02": {
+   "status": "closed",
+   "note": "Hafta sonu"
   }
  },
  "last_run": {
-  "at": "2027-01-01T21:52:17+03:00",
+  "at": "2027-01-02T00:28:15+03:00",
   "trigger": "schedule",
   "slots": [],
   "failed": [],
